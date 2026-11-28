@@ -1,0 +1,26 @@
+Drug,SMILES,Prediction,Probability
+Erastin,CCOC1=CC=CC=C1N2C(=O)C3=CC=CC=C3N=C2C(C)N4CCN(CC4)C(=O)COC5=CC=C(C=C5)Cl,Ferroptosis-Inducer,0.963004639118514
+sulfasalazine,C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N=NC3=CC(=C(C=C3)O)C(=O)O,Ferroptosis-Inducer,0.5764491592030212
+sorafenib,CNC(=O)C1=NC=CC(=C1)OC2=CC=C(C=C2)NC(=O)NC3=CC(=C(C=C3)Cl)C(F)(F)F,Ferroptosis-Inducer,0.7507849204318541
+glutamate,C(CC(=O)O)[C@@H](C(=O)O)N,Ferroptosis-Inducer,0.6105566311423554
+lanperisone,C[C@H](CN1CCCC1)C(=O)C2=CC=C(C=C2)C(F)(F)F,Ferroptosis-Inducer,0.5898267199394884
+RSL3,COC(=O)[C@H]1CC2C([C@@H](N1C(=O)CCl)C3=CC=C(C=C3)C(=O)OC)NC4=CC=CC=C24,Ferroptosis-Inducer,0.8382058214240469
+ML162,COC1=C(C=C(C=C1)N(C(C2=CC=CS2)C(=O)NCCC3=CC=CC=C3)C(=O)CCl)Cl,Ferroptosis-Inducer,0.9831655555048576
+ML210,CC1=C(C(=NO1)C(=O)N2CCN(CC2)C(C3=CC=C(C=C3)Cl)C4=CC=C(C=C4)Cl)[N+](=O)[O-],Ferroptosis-Inducer,0.9391904963773688
+FIN56,C1CCC(CC1)NS(=O)(=O)C2=CC3=C(C=C2)C4=C(C3=NO)C=C(C=C4)S(=O)(=O)NC5CCCCC5,Ferroptosis-Inducer,0.7839866975274823
+withaferin,CC1=C(C(=O)O[C@H](C1)[C@@H](C)[C@H]2CC[C@@H]3[C@@]2(CC[C@H]4[C@H]3C[C@@H]5[C@]6([C@@]4(C(=O)C=C[C@@H]6O)C)O5)C)CO,Ferroptosis-Inducer,0.9267281904013748
+Artesunate,C[C@@H]1CC[C@H]2[C@H]([C@@H](O[C@H]3[C@@]24[C@H]1CC[C@](O3)(OO4)C)OC(=O)CCC(=O)O)C,Ferroptosis-Inducer,0.9300117782346264
+artemisinin,C[C@@H]1CC[C@H]2[C@H](C(=O)O[C@H]3[C@@]24[C@H]1CC[C@](O3)(OO4)C)C,Ferroptosis-Inducer,0.9269718677746804
+siramesine,C1CN(CCC12C3=CC=CC=C3CO2)CCCCC4=CN(C5=CC=CC=C54)C6=CC=C(C=C6)F,Ferroptosis-Inducer,0.7363689539542181
+lapatinib,CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl,Ferroptosis-Inducer,0.7827887001433553
+salinomycin,CC[C@H]([C@H]1CC[C@@H]([C@@H](O1)[C@@H](C)[C@@H]([C@H](C)C(=O)[C@H](CC)[C@@H]2[C@H](C[C@H]([C@]3(O2)C=C[C@H]([C@@]4(O3)CC[C@@](O4)(C)[C@H]5CC[C@@]([C@@H](O5)C)(CC)O)O)C)C)O)C)C(=O)O,Ferroptosis-Inducer,0.9479622272624152
+ferumoxytol,[O-2].[O-2].[O-2].[O-2].[Fe+2].[Fe+3].[Fe+3],Ferroptosis-Inducer,0.8920622284913994
+cisplatin,N.N.Cl[Pt]Cl,Ferroptosis-Inducer,0.860767078761207
+Ferrostatin-1,CCOC(=O)C1=CC(=C(C=C1)NC2CCCCC2)N,Ferroptosis-Inhibitor,0.9392678579409268
+Liproxstatin-1,C1CNCCC12C(=NCC3=CC(=CC=C3)Cl)NC4=CC=CC=C4N2,Ferroptosis-Inhibitor,0.915087140545824
+vitamin  E,CC1=C(C2=C(CC[C@@](O2)(C)CCC[C@H](C)CCC[C@H](C)CCCC(C)C)C(=C1O)C)C,Ferroptosis-Inhibitor,0.952318413784182
+CoQ10,CC1=C(C(=O)C(=C(C1=O)OC)OC)C/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CC/C=C(\\C)/CCC=C(C)C,Ferroptosis-Inhibitor,0.8668090615844236
+UAMC-3203,C1CCC(CC1)NC2=C(C=C(C=C2)S(=O)(=O)NCCN3CCNCC3)NCC4=CC=CC=C4,Ferroptosis-Inhibitor,0.9844053474960616
+Deferoxamine,CC(=O)N(CCCCCNC(=O)CCC(=O)N(CCCCCNC(=O)CCC(=O)N(CCCCCN)O)O)O,Ferroptosis-Inhibitor,0.7712403090159314
+deferiprone,CC1=C(C(=O)C=CN1C)O,Ferroptosis-Inhibitor,0.767207972985192
+clioquinol,C1=CC2=C(C(=C(C=C2Cl)I)O)N=C1,Ferroptosis-Inhibitor,0.8432545666381226

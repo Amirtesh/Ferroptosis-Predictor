@@ -1,0 +1,26 @@
+Drug,in_dataset,split,label_in_dataset,max_sim_train,in_AD
+Erastin,True,train,Ferroptosis-Inducer,1.0,True
+sulfasalazine,True,train,Ferroptosis-Inducer,1.0,True
+sorafenib,True,test,Ferroptosis-Inducer,0.29411764705882354,False
+glutamate,False,,,0.6818181818181818,True
+lanperisone,True,test,Ferroptosis-Inducer,0.27586206896551724,False
+RSL3,False,,,0.4864864864864865,True
+ML162,True,test,Ferroptosis-Inducer,0.873015873015873,True
+ML210,True,train,Ferroptosis-Inducer,1.0,True
+FIN56,True,train,Ferroptosis-Inducer,1.0,True
+withaferin,True,train,Ferroptosis-Inducer,1.0,True
+Artesunate,True,train,Ferroptosis-Inducer,1.0,True
+artemisinin,True,train,Ferroptosis-Inducer,1.0,True
+siramesine,True,train,Ferroptosis-Inducer,1.0,True
+lapatinib,True,test,Ferroptosis-Inducer,0.31683168316831684,True
+salinomycin,True,train,Ferroptosis-Inducer,1.0,True
+ferumoxytol,False,,,0.1111111111111111,False
+cisplatin,True,train,Ferroptosis-Inducer,1.0,True
+Ferrostatin-1,True,train,Ferroptosis-Inhibitor,1.0,True
+Liproxstatin-1,True,test,Ferroptosis-Inhibitor,0.2786885245901639,False
+vitamin  E,True,train,Ferroptosis-Inhibitor,1.0,True
+CoQ10,True,train,Ferroptosis-Inhibitor,1.0,True
+UAMC-3203,True,train,Ferroptosis-Inhibitor,1.0,True
+Deferoxamine,True,train,Ferroptosis-Inhibitor,1.0,True
+deferiprone,True,train,Ferroptosis-Inhibitor,1.0,True
+clioquinol,True,train,Ferroptosis-Inhibitor,1.0,True
